@@ -1,0 +1,2 @@
+WORKER_MESSAGE: finished conversation with stop
+WORKER_MESSAGE: finished conversation with start
